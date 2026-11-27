@@ -1,6 +1,6 @@
 # About me
 
-Diego Toharia’s small personal homepage: https://deigote.github.io/about-me/
+Diego Toharia’s small personal homepage: https://deigote.com/
 
 Plain HTML and CSS. No build, JavaScript, packages, external fonts or tracking.
 
@@ -27,4 +27,8 @@ GitHub Pages serves the root of `master`. Push a commit to `master` to publish;
 `.nojekyll` disables Jekyll. No Actions workflow or compilation is needed.
 
 The old Groovy/Docker generator, legacy fonts and unused icons are in Git history.
-No custom domain is configured yet.
+The custom domain is `deigote.com` (`CNAME`). DNS stays at OVH: the apex A
+records point to GitHub Pages and `www` is a CNAME to `deigote.github.io`.
+GitHub redirects `www` to the apex. `about-me/index.html` preserves the old path
+with an immediate HTML redirect to the homepage. Mail and other DNS records
+are managed separately and must be preserved.

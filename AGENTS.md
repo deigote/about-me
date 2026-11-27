@@ -1,7 +1,7 @@
 # Keep it simple
 
 This is Diego Toharia’s personal homepage, served by GitHub Pages at
-https://deigote.github.io/about-me/ from the root of `master`.
+https://deigote.com/ from the root of `master`.
 
 - Edit `index.html`, `styles.css` and `assets/` directly. There is no build step.
 - Do not introduce frameworks, package managers, generators, JavaScript, analytics
@@ -15,7 +15,8 @@ https://deigote.github.io/about-me/ from the root of `master`.
   the local source is `../cv/Diego Toharia - CV (English).tex` when available.
   Never copy private contact details from the CV into the public site.
 - Projects are a short list: title, one-line description, direct link.
-- Use relative local asset paths so both `file://` and `/about-me/` work.
+- Use relative local asset paths so both `file://` and the domain root work.
+- Preserve `CNAME` and the legacy `about-me/index.html` redirect.
 - Maintain accessible names for icon links, visible keyboard focus, semantic
   headings and readable responsive layouts.
 - Preview with `python3 -m http.server 8000 --bind 127.0.0.1`. Check desktop and
