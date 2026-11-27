@@ -1,23 +1,28 @@
-# about-me
+# About me
 
-This `about me` page was an excuse to have some fun creating a simple, static page using `Groovy` 
-for generating the content, `Docker` for building it, and `Travis CI` for deploying it.
+Diego Toharia’s small personal homepage: https://deigote.github.io/about-me/
 
-[![Build Status][travis-image]][travis-url] [![Build Status][visit-image]][visit-url]
+Plain HTML and CSS. No build, JavaScript, packages, external fonts or tracking.
 
-### Technologies
+## Edit and preview
 
-This `about me` page is possible thanks to the following great technologies:
-- [Groovy language](src/index.groovy) ([more about Groovy](http://www.groovy-lang.org/))
-- [Groovy's Config Slurper](src/config.groovy) ([more about Config Slurper](http://docs.groovy-lang.org/latest/html/gapi/groovy/util/ConfigSlurper.html))
-- [Groovy's Template Engine](src/index.html.template) ([more about Template Engine](http://docs.groovy-lang.org/next/html/documentation/template-engines.html))
-- [Travis CI](.travis.yml) ([more about Travis CI](https://travis-ci.org/))
-- [Docker](Dockerfile) ([more about docker](https://www.docker.com/))
+Edit `index.html` for the biography, links and projects; `styles.css` for presentation.
+`assets/` holds the original photograph, 128px section icons (shown at 64px) and favicon.
+The small link icons are inline SVG symbols in `index.html`. Fonts come from the visitor’s system.
 
-[travis-url]: https://travis-ci.org/deigote/cv
-[travis-image]: https://travis-ci.org/deigote/cv.svg?branch=master
+Open `index.html` directly, or preview with:
 
-[visit-url]: http://deigote.com/about-me
-[visit-image]: https://img.shields.io/badge/visit-me-green.svg
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
 
+Visit http://127.0.0.1:8000/. Check a desktop and a narrow mobile viewport, keyboard
+focus, every link and local asset before publishing.
 
+## Publish
+
+GitHub Pages serves the root of `master`. Push a commit to `master` to publish;
+`.nojekyll` disables Jekyll. No Actions workflow or compilation is needed.
+
+The old Groovy/Docker generator, legacy fonts and unused icons are in Git history.
+No custom domain is configured yet.

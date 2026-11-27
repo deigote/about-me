@@ -1,9 +1,1 @@
-index.html
-.project
-*.css.*
-*.js.*
-*.ico.*
-*.css_*
-*.js_*
-.idea
-*.iml
+.DS_Store
