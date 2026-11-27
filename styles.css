@@ -1,81 +1,89 @@
-/* Plain CSS; the photograph and two original section icons are local assets. */
+/* No build step or external resources. The photo yields space before the text. */
 :root {
   color-scheme: light;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  font-size: 15px;
-  line-height: 1.55;
-  color: #242824;
-  background: #151916;
+  font: 14px/1.48 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   -webkit-font-smoothing: antialiased;
+  color: #25332d;
+  background: #151916;
+  --muted: #606c63;
+  --line: #cbd2c8;
+  --paper: #fafbf7;
 }
 * { box-sizing: border-box; }
-body { margin: 0; padding: 36px 24px; }
-a { color: #305752; text-underline-offset: 3px; text-decoration-thickness: 1px; }
-a:hover { color: #162f2b; }
-a:focus-visible { outline: 3px solid #527b72; outline-offset: 5px; border-radius: 2px; }
+body, h1, h2, p, ul { margin: 0; }
+h1 { font-size: 32px; font-weight: 600; letter-spacing: -.045em; line-height: 1.15; }
+h2 { font-size: 15px; font-weight: 600; letter-spacing: -.015em; line-height: 1.2; }
 strong { font-weight: 600; }
-p { margin: 0 0 14px; }
-h1, h2 { margin: 0; font-weight: 600; line-height: 1.2; letter-spacing: -.035em; }
-h1 { font-size: clamp(1.8rem, 3vw, 2.35rem); }
-h2 { font-size: 1.3rem; }
+a { color: #2d6256; text-underline-offset: 3px; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 3px solid #d29925; outline-offset: 4px; }
 .icon-definitions { position: absolute; width: 0; height: 0; overflow: hidden; }
-.skip-link { position: absolute; top: -100px; left: 24px; padding: 8px 16px; background: white; z-index: 1; }
+.skip-link { position: absolute; top: -100px; left: 20px; padding: 8px 16px; background: var(--paper); z-index: 1; }
 .skip-link:focus { top: 8px; }
-.portrait {
-  max-width: 1200px;
-  min-height: 810px;
+.scene {
+  max-width: 1360px;
+  min-height: 100svh;
   margin: auto;
-  padding: 28px;
-  display: grid;
-  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
-  gap: 34px;
-  align-items: start;
-  background: #454c40 url("assets/background.jpg") center center / cover no-repeat;
+  padding: 24px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  background: #4e5749 url("assets/background.jpg") left center / cover no-repeat;
 }
-.panel { background: rgb(255 255 255 / 90%); padding: 28px; border: 1px solid rgb(255 255 255 / 35%); }
-.about { grid-column: 2; grid-row: 1; }
-.about header { margin: 0 0 28px 80px; }
-.nickname { margin: 6px 0 0; color: #61675f; font-size: .92rem; }
-.section { display: flex; gap: 16px; align-items: start; }
-.section-icon { width: 64px; height: 64px; flex-shrink: 0; margin-top: 4px; }
-.section-content { min-width: 0; }
-.personal { border-top: 1px solid #ccd0c9; margin-top: 24px; padding-top: 24px; }
-.learn-more { font-size: .8rem; font-weight: 500; letter-spacing: .045em; color: #61675f; margin: 20px 0 10px; }
-.social-links { display: flex; gap: 10px; flex-wrap: wrap; list-style: none; padding: 0; margin: 0; }
-.social-links a { width: 44px; height: 44px; display: grid; place-items: center; color: #3d4e46; background: rgb(255 255 255 / 45%); border: 1px solid #aab5ab; border-radius: 8px; }
-.social-links a:hover { background: #fff; border-color: #536b5e; }
-.social-links svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-.projects { grid-column: 1; grid-row: 1; align-self: end; margin-top: 350px; }
-.projects h2 { margin-bottom: 20px; }
-.project-list { margin: 0; padding-left: 17px; }
-.project-list li { padding-left: 3px; margin-bottom: 17px; }
-.project-list li:last-child { margin-bottom: 0; }
-.project-list li::marker { color: #849187; font-size: .7em; }
-.project-list a { text-decoration: none; font-weight: 600; }
+/* Half the page on desktop; retain a 600px reading column as the photo narrows. */
+.sheet { width: max(50%, 600px); max-width: 100%; padding: 28px; background: rgb(252 253 248 / 93%); }
+.intro { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; margin-bottom: 25px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.nickname { color: var(--muted); font-size: 13px; letter-spacing: .025em; white-space: nowrap; }
+.nickname span { color: #3b6755; }
+.bio { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 26px; }
+.section-head { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+.section-icon { display: block; width: 46px; height: 46px; }
+.copy { font-size: 13px; }
+.copy > p + p { margin-top: 9px; }
+.more { margin-top: 16px; }
+.learn { display: block; font-size: 11px; letter-spacing: .035em; color: var(--muted); margin-bottom: 7px; }
+.socials { display: flex; gap: 6px; flex-wrap: wrap; list-style: none; padding: 0; }
+.social {
+  display: grid; place-items: center; width: 36px; height: 36px;
+  border-radius: 7px; color: #fff; border: 1px solid rgb(0 0 0 / 8%);
+  background: var(--brand); box-shadow: inset 0 1px 0 rgb(255 255 255 / 30%), 0 2px 3px rgb(0 0 0 / 8%);
+}
+.social:hover { filter: brightness(1.12); }
+.social svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.linkedin { --brand: #1879b6; }
+.github { --brand: #67518b; }
+.blog { --brand: #d98032; }
+.work { --brand: #7952ae; }
+.twitter { --brand: #238fc0; }
+.beer { --brand: #b87b16; }
+.projects { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line); }
+.projects h2 { margin-bottom: 14px; }
+.project-list { list-style: none; padding: 0; display: grid; gap: 12px 24px; grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+.project-list a { text-decoration: none; font-weight: 600; font-size: 13px; }
 .project-list a:hover { text-decoration: underline; }
-.project-list a span { font-weight: 400; font-size: .85em; margin-left: 4px; color: #6e7e73; }
-.project-list p { margin: 2px 0 0; font-size: .84rem; color: #535e55; }
-@media (min-width: 1500px) { body { padding-top: 60px; } }
-@media (max-width: 1000px) {
-  body { padding: 20px; }
-  .portrait { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); padding: 20px; gap: 20px; }
-  .panel { padding: 22px; }
-  .about header { margin-left: 0; }
-  .section { gap: 12px; }
-  .section-icon { width: 48px; height: 48px; }
-  .project-list p { font-size: .82rem; }
+.project-list a span { margin-left: 7px; font-size: 11px; font-weight: 400; color: #6a8070; }
+.project-list p { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+@media (max-width: 650px) {
+  body { background: var(--paper); }
+  .scene { padding: 0; background: none; align-items: start; }
+  .sheet { width: 100%; padding: 26px; background: var(--paper); }
 }
-@media (max-width: 900px) {
-  body { padding: 0; }
-  .portrait { display: flex; flex-direction: column; gap: 18px; padding: 270px 18px 24px; background-position: left top; background-size: auto 680px; background-attachment: fixed; }
-  .panel { width: 100%; padding: 24px; background: rgb(255 255 255 / 94%); }
-  .about header { margin-bottom: 24px; }
-  .projects { margin-top: 0; align-self: auto; }
-  .section-icon { width: 56px; height: 56px; }
-  .project-list p { font-size: .9rem; }
+@media (max-width: 480px) {
+  .sheet { padding: 24px 20px; }
+  h1 { font-size: 30px; }
+  .bio { display: block; }
+  .life { display: grid; grid-template-columns: 44px minmax(0,1fr); gap: 10px; }
+  .section-head { display: block; margin: 0; }
+  .section-head h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .section-icon { width: 44px; height: 44px; }
+  .copy { font-size: 14px; }
+  .personal-section { margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--line); }
+  .more { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .learn { margin: 0; }
+  .social { width: 40px; height: 40px; }
+  .project-list { grid-template-columns: 1fr; }
+  .project-list li { display: grid; grid-template-columns: 110px minmax(0,1fr); gap: 10px; }
 }
-@media (max-width: 380px) {
-  .panel { padding: 20px; }
-  .section { gap: 10px; }
-  .section-icon { width: 40px; height: 40px; }
+@media (pointer: coarse) {
+  .social { width: 44px; height: 44px; }
 }

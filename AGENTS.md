@@ -7,7 +7,10 @@ https://deigote.github.io/about-me/ from the root of `master`.
 - Do not introduce frameworks, package managers, generators, JavaScript, analytics
   or external font requests for a static page that does not need them.
 - Preserve the photograph behind the content and the original work/personal icons.
-  Keep link icons small, consistent inline SVGs. Use system fonts.
+  Keep link icons small, colorful, consistent inline SVGs. Use system fonts.
+- Keep all content in the right half on desktop. The photo yields width first;
+  hide it below 650px and reflow the content for narrow screens. Keep the nickname
+  beside the name when it fits, with natural wrapping on phones.
 - Keep the biography short. Professional facts should agree with Diego’s CV;
   the local source is `../cv/Diego Toharia - CV (English).tex` when available.
   Never copy private contact details from the CV into the public site.

@@ -8,6 +8,8 @@ Plain HTML and CSS. No build, JavaScript, packages, external fonts or tracking.
 
 Edit `index.html` for the biography, links and projects; `styles.css` for presentation.
 `assets/` holds the original photograph, 128px section icons (shown at 64px) and favicon.
+The Split layout keeps all content in the right half on desktop; the photo narrows
+first and disappears below 650px. Work and life stack below 480px.
 The small link icons are inline SVG symbols in `index.html`. Fonts come from the visitor’s system.
 
 Open `index.html` directly, or preview with:

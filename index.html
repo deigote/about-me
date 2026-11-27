@@ -14,58 +14,49 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#about">Skip to content</a>
-  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="linkedin" viewBox="0 0 24 24"><path d="M5 9v11M5 4v.1M10 20V9h5a4 4 0 0 1 4 4v7M10 14a4 4 0 0 1 8-1"/><circle cx="5" cy="4.5" r=".5"/></symbol>
-    <symbol id="github" viewBox="0 0 24 24"><path d="M9 19c-4 1-4-2-6-2m12 5v-4a3.5 3.5 0 0 0-1-3c3-.3 6-1.5 6-6a4.7 4.7 0 0 0-1-3c.3-1 .2-2-.1-3-1.5 0-3 1-3.5 1.4a12 12 0 0 0-6.8 0C8 4 6.5 3 5 3c-.3 1-.4 2-.1 3a4.7 4.7 0 0 0-1 3c0 4.5 3 5.7 6 6a3.5 3.5 0 0 0-1 3v4"/></symbol>
-    <symbol id="blog" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></symbol>
-    <symbol id="work" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12a24 24 0 0 0 18 0M12 12v4"/></symbol>
-    <symbol id="twitter" viewBox="0 0 24 24"><path d="M22 5.9a8 8 0 0 1-2.4.7 4.2 4.2 0 0 0 1.8-2.3 8 8 0 0 1-2.6 1 4.2 4.2 0 0 0-7.2 3.8A11.9 11.9 0 0 1 3 4.7a4.2 4.2 0 0 0 1.3 5.6 4.2 4.2 0 0 1-1.9-.5 4.2 4.2 0 0 0 3.3 4.2 4.2 4.2 0 0 1-1.8.1A4.2 4.2 0 0 0 7.8 17 8.4 8.4 0 0 1 2 18.7a11.8 11.8 0 0 0 18.2-10A8.4 8.4 0 0 0 22 5.9Z"/></symbol>
-    <symbol id="beer" viewBox="0 0 24 24"><path d="M5 8v11a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8M17 9h2a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-2M9 11v6M13 11v6"/><path d="M5 8a3 3 0 0 1-1-5 3 3 0 0 1 5-1 3 3 0 0 1 5 1 3 3 0 0 1 4 5Z"/></symbol>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <div class="homepage">
+      <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="split-linkedin" viewBox="0 0 24 24"><path d="M5 9v11M5 4v.1M10 20V9h5a4 4 0 0 1 4 4v7M10 14a4 4 0 0 1 8-1"/><circle cx="5" cy="4.5" r=".5"/></symbol>
+    <symbol id="split-github" viewBox="0 0 24 24"><path d="M9 19c-4 1-4-2-6-2m12 5v-4a3.5 3.5 0 0 0-1-3c3-.3 6-1.5 6-6a4.7 4.7 0 0 0-1-3c.3-1 .2-2-.1-3-1.5 0-3 1-3.5 1.4a12 12 0 0 0-6.8 0C8 4 6.5 3 5 3c-.3 1-.4 2-.1 3a4.7 4.7 0 0 0-1 3c0 4.5 3 5.7 6 6a3.5 3.5 0 0 0-1 3v4"/></symbol>
+    <symbol id="split-blog" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></symbol>
+    <symbol id="split-work" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12a24 24 0 0 0 18 0M12 12v4"/></symbol>
+    <symbol id="split-twitter" viewBox="0 0 24 24"><path d="M22 5.9a8 8 0 0 1-2.4.7 4.2 4.2 0 0 0 1.8-2.3 8 8 0 0 1-2.6 1 4.2 4.2 0 0 0-7.2 3.8A11.9 11.9 0 0 1 3 4.7a4.2 4.2 0 0 0 1.3 5.6 4.2 4.2 0 0 1-1.9-.5 4.2 4.2 0 0 0 3.3 4.2 4.2 4.2 0 0 1-1.8.1A4.2 4.2 0 0 0 7.8 17 8.4 8.4 0 0 1 2 18.7a11.8 11.8 0 0 0 18.2-10A8.4 8.4 0 0 0 22 5.9Z"/></symbol>
+    <symbol id="split-beer" viewBox="0 0 24 24"><path d="M5 8v11a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8M17 9h2a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-2M9 11v6M13 11v6"/><path d="M5 8a3 3 0 0 1-1-5 3 3 0 0 1 5-1 3 3 0 0 1 5 1 3 3 0 0 1 4 5Z"/></symbol>
   </svg>
-  <main class="portrait">
-    <article class="panel about" id="about" aria-labelledby="name">
-      <header>
-        <h1 id="name">Diego Toharia</h1>
-        <p class="nickname">also known as deigote</p>
-      </header>
-      <section class="section" aria-label="Work">
-        <img class="section-icon" src="assets/professional.png" width="64" height="64" alt="">
-        <div class="section-content">
-          <p>I’m a <strong>staff software engineer</strong> at <a href="https://www.datadoghq.com/">Datadog</a>, working on backend systems and distributed architectures.</p>
-          <p>I enjoy building software, helping teams make sound engineering decisions and mentoring engineers. My background spans the <strong>JVM ecosystem</strong>, cloud infrastructure and, more recently, <strong>AI-assisted development</strong>.</p>
-          <h2 class="learn-more">Learn more</h2>
-          <ul class="social-links" aria-label="Work links">
-            <li><a href="https://www.linkedin.com/in/dtoharia/" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="#linkedin"/></svg></a></li>
-            <li><a href="https://github.com/deigote" aria-label="GitHub" title="GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a></li>
-            <li><a href="https://blog.deigote.com/category/informatica-internet-y-tecnologia/" aria-label="Technical blog" title="Technical blog"><svg aria-hidden="true"><use href="#blog"/></svg></a></li>
-            <li><a href="https://www.datadoghq.com/" aria-label="Datadog" title="Datadog"><svg aria-hidden="true"><use href="#work"/></svg></a></li>
-          </ul>
+      <main class="scene" id="content">
+        <div class="sheet">
+          <header class="intro"><h1>Diego Toharia</h1><p class="nickname">also known as <span>deigote</span></p></header>
+          <div class="bio">
+            <section class="life work-section" aria-label="Work">
+              <div class="section-head"><img class="section-icon" src="assets/professional.png" width="46" height="46" alt=""><h2>Work</h2></div>
+              <div class="copy"><p>I’m a <strong>staff software engineer</strong> at <a href="https://www.datadoghq.com/">Datadog</a>, building backend systems and distributed architectures.</p>
+                <p>I enjoy hands-on technical leadership, mentoring and turning ideas into working software. My background spans the JVM, cloud infrastructure and AI-assisted development.</p>
+                <div class="more"><span class="learn">Learn more</span><ul class="socials">
+                <li><a class="social linkedin" href="https://www.linkedin.com/in/dtoharia/" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="#split-linkedin"/></svg></a></li>
+                <li><a class="social github" href="https://github.com/deigote" aria-label="GitHub" title="GitHub"><svg aria-hidden="true"><use href="#split-github"/></svg></a></li>
+                <li><a class="social blog" href="https://blog.deigote.com/category/informatica-internet-y-tecnologia/" aria-label="Technical blog" title="Technical blog"><svg aria-hidden="true"><use href="#split-blog"/></svg></a></li>
+                <li><a class="social work" href="https://www.datadoghq.com/" aria-label="Datadog" title="Datadog"><svg aria-hidden="true"><use href="#split-work"/></svg></a></li>
+              </ul></div></div>
+            </section>
+            <section class="life personal-section" aria-label="Personal">
+              <div class="section-head"><img class="section-icon" src="assets/personal.png" width="46" height="46" alt=""><h2>Life</h2></div>
+              <div class="copy"><p>A self-appointed <strong>beer taster</strong>, writing at <a href="https://unacervezaaldia.es/">Una cerveza al día</a>. Also into music, travelling and outdoor sports.</p>
+                <div class="more"><span class="learn">Learn more</span><ul class="socials">
+                <li><a class="social twitter" href="https://twitter.com/deigote" aria-label="Twitter" title="Twitter"><svg aria-hidden="true"><use href="#split-twitter"/></svg></a></li>
+                <li><a class="social beer" href="https://unacervezaaldia.es/" aria-label="Una cerveza al día" title="Una cerveza al día"><svg aria-hidden="true"><use href="#split-beer"/></svg></a></li>
+              </ul></div></div>
+            </section>
+          </div>
+          <section class="projects" aria-labelledby="split-projects"><h2 id="split-projects">Things I build</h2><ul class="project-list">
+                <li><a href="https://deigote.github.io/luz-pvpc/">Luz PVPC<span aria-hidden="true">↗</span></a><p>Spain’s hourly electricity prices.</p></li>
+                <li><a href="https://deigote.github.io/cgm-explorer/">CGM Explorer<span aria-hidden="true">↗</span></a><p>Glucose readings and patterns.</p></li>
+                <li><a href="https://deigote.github.io/matheheft/">Matheheft<span aria-hidden="true">↗</span></a><p>An interactive German maths workbook.</p></li>
+                <li><a href="https://deigote.github.io/recetario/">Recetario<span aria-hidden="true">↗</span></a><p>Recipes for everyday batch cooking.</p></li>
+                <li><a href="https://deigote.github.io/cafe-de-datos/">Café de datos<span aria-hidden="true">↗</span></a><p>A personal coffee tasting notebook.</p></li>
+              </ul></section>
         </div>
-      </section>
-      <section class="section personal" aria-label="Personal">
-        <img class="section-icon" src="assets/personal.png" width="64" height="64" alt="">
-        <div class="section-content">
-          <p>When I’m not working, I like to joke about being a <strong>beer taster</strong>. I write about good beer at <a href="https://unacervezaaldia.es/" lang="es">Una cerveza al día</a>.</p>
-          <p>I also love <strong>music</strong>, travelling and outdoor sports.</p>
-          <h2 class="learn-more">Learn more</h2>
-          <ul class="social-links" aria-label="Personal links">
-            <li><a href="https://twitter.com/deigote" aria-label="Twitter" title="Twitter"><svg aria-hidden="true"><use href="#twitter"/></svg></a></li>
-            <li><a href="https://unacervezaaldia.es/" aria-label="Una cerveza al día" title="Una cerveza al día"><svg aria-hidden="true"><use href="#beer"/></svg></a></li>
-          </ul>
-        </div>
-      </section>
-    </article>
-    <section class="panel projects" aria-labelledby="projects-title">
-      <h2 id="projects-title">Things I build</h2>
-      <ul class="project-list">
-        <li><a href="https://deigote.github.io/luz-pvpc/">Luz PVPC <span aria-hidden="true">↗</span></a><p>Spain’s hourly electricity prices.</p></li>
-        <li><a href="https://deigote.github.io/cgm-explorer/">CGM Explorer <span aria-hidden="true">↗</span></a><p>Explore glucose readings and patterns.</p></li>
-        <li><a href="https://deigote.github.io/matheheft/">Matheheft <span aria-hidden="true">↗</span></a><p>An interactive maths workbook in German.</p></li>
-        <li><a href="https://deigote.github.io/recetario/">Recetario <span aria-hidden="true">↗</span></a><p>My recipes for everyday batch cooking.</p></li>
-        <li><a href="https://deigote.github.io/cafe-de-datos/">Café de datos <span aria-hidden="true">↗</span></a><p>A personal coffee tasting notebook.</p></li>
-      </ul>
-    </section>
-  </main>
+      </main>
+    </div>
 </body>
 </html>
